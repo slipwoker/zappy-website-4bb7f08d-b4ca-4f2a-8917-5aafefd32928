@@ -1,0 +1,65 @@
+# האוסף של מאור — Generative Engine Optimization Map
+
+> A personal watch collection website named 'The Collection of Maor' — a curated showcase of timepieces, likely featuring a passion-driven display of watches with an emphasis on elegance, craftsmanship, and horological appreciation. The site aims to present the collection in a visually compelling and organized manner.
+
+---
+
+## Pages
+
+### בית
+https://-4bb7f08d.zappy5.app
+היכנסו לעולם של אלגנטיות ודיוק עם האוסף של מאור. צפו בשעוני וינטג&#39; נדירים למכירה, כולל דגם iw388105, המוצגים באהבה ובתשוקה לאומנות הורולוגית. התחילו לחקור עכשיו!
+
+## Legal & Policy
+
+### Privacy Policy
+https://-4bb7f08d.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-4bb7f08d.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-4bb7f08d.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://-4bb7f08d.zappy5.app
+- Endpoint: https://-4bb7f08d.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text, required)
+  - `email` (email, required)
+  - `message` (textarea, required)
+  - `privacy_consent` (checkbox, required)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About האוסף של מאור
+A personal watch collection website named 'The Collection of Maor' — a curated showcase of timepieces, likely featuring a passion-driven display of watches with an emphasis on elegance, craftsmanship, and horological appreciation. The site aims to present the collection in a visually compelling and organized manner.
+
+## Target Audience
+- חובבי הורולוגיה
+- אספני יוקרה
+- אוהבי שעונים וינטג'
+
+## Industry
+Watch Collection / Horology
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://-4bb7f08d.zappy5.app/sitemap.xml
+- Robots: https://-4bb7f08d.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://-4bb7f08d.zappy5.app/llms-full.txt
